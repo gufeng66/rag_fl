@@ -1,0 +1,11 @@
+﻿langchain
+langchain-openai
+langchain-huggingface
+langchain-chroma
+sentence-transformers
+chromadb
+torch>=2.6
+python-docx
+python-dotenv
+streamlit
+pytest
